@@ -1,0 +1,4397 @@
+[
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [195, 114, 245, 175], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00000_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [63, 158, 184, 341], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00001_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [327, 163, 442, 337], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00002_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [254, 225, 324, 279], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00004_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [200, 235, 236, 270], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00005_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [275, 284, 368, 380], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00006_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [130, 151, 217, 247], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00007_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [165, 234, 232, 295], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00008_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [303, 151, 372, 227], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00009_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [111, 72, 226, 168], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00010_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [133, 60, 278, 170], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00011_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [241, 292, 290, 345], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00014_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [233, 311, 342, 400], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00017_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [290, 306, 356, 369], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00018_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [120, 18, 211, 101], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00019_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [162, 82, 252, 180], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00020_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [328, 160, 451, 331], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00021_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [260, 152, 379, 260], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00024_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [181, 139, 232, 175], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00025_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [263, 131, 401, 300], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00026_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [172, 284, 254, 370], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00027_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [187, 81, 400, 283], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00029_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [80, 238, 176, 334], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00030_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [163, 190, 232, 255], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00031_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [271, 269, 345, 347], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00032_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [143, 75, 268, 168], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00034_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [29, 64, 92, 141], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00037_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [137, 138, 179, 170], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00038_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [211, 256, 328, 403], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00039_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [236, 271, 308, 351], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00041_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [299, 194, 392, 264], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00042_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [284, 262, 321, 287], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00043_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [186, 273, 250, 328], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00045_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [141, 345, 239, 454], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00046_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [220, 96, 272, 147], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00048_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [114, 278, 196, 377], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00050_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [190, 104, 293, 219], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00053_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [180, 262, 296, 408], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00054_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [272, 307, 339, 353], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00055_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [124, 106, 210, 219], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00056_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [139, 302, 221, 372], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00058_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [280, 277, 338, 339], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00059_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [229, 233, 321, 345], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00060_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [143, 346, 239, 452], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00061_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [327, 164, 388, 216], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00062_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [140, 136, 243, 220], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00064_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [266, 160, 314, 221], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00065_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [177, 208, 235, 273], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00066_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [137, 109, 163, 145], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00067_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [276, 112, 388, 238], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00068_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [185, 158, 297, 288], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00069_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [157, 223, 260, 294], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00070_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [230, 127, 320, 221], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00072_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [248, 112, 275, 171], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00073_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [178, 252, 239, 316], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00074_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [190, 109, 269, 191], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00075_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [266, 208, 378, 269], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00076_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [194, 101, 227, 140], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00077_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [335, 114, 452, 260], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00078_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [192, 226, 288, 289], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00080_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [139, 110, 212, 196], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00082_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [271, 282, 393, 394], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00084_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [243, 167, 328, 247], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00085_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [176, 249, 243, 319], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00086_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [271, 195, 377, 304], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00088_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [234, 172, 302, 236], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00089_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [180, 162, 271, 255], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00090_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [243, 148, 331, 255], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00091_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [204, 292, 268, 354], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00092_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [313, 264, 386, 360], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00093_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [159, 33, 202, 79], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00094_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [144, 112, 271, 217], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00095_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [105, 56, 161, 128], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00096_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [202, 104, 274, 171], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00097_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [266, 270, 347, 344], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00099_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [184, 312, 234, 380], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00100_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [239, 73, 313, 136], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00102_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [134, 255, 228, 336], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00103_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [235, 324, 328, 406], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00104_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [243, 166, 328, 244], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00105_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [164, 269, 246, 356], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00106_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [137, 61, 256, 168], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00109_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [164, 264, 224, 327], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00113_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [188, 90, 276, 161], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00115_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [288, 69, 401, 173], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00118_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [134, 256, 208, 358], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00120_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [249, 276, 354, 358], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00121_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [300, 158, 392, 253], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00122_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [219, 175, 285, 248], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00123_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [70, 84, 148, 164], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00124_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [316, 75, 355, 108], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00126_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [189, 178, 262, 262], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00127_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [182, 83, 263, 158], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00128_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [41, 101, 71, 153], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00129_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [55, 123, 132, 186], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00130_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [140, 299, 206, 354], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00131_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [249, 108, 335, 189], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00132_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [224, 147, 325, 235], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00133_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [201, 256, 250, 294], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00134_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [262, 135, 398, 300], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00139_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [196, 233, 274, 290], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00141_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [118, 66, 484, 403], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00143_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [49, 45, 180, 196], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00144_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [38, 69, 551, 729], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00145_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [4, 8, 416, 488], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00146_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [42, 28, 193, 204], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00147_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [45, 23, 188, 199], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00149_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [143, 33, 884, 986], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00151_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [167, 0, 488, 358], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00152_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [30, 26, 406, 466], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00153_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [29, 1, 206, 139], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00154_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [5, 7, 441, 508], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00155_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [30, 17, 206, 149], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00156_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [34, 22, 190, 216], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00157_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [19, 9, 192, 234], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00158_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [39, 35, 185, 197], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00159_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [0, 32, 232, 330], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00160_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [34, 20, 186, 200], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00162_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [32, 1, 497, 370], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00163_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [43, 20, 181, 194], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00164_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [31, 5, 194, 210], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00165_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [22, 18, 209, 253], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00167_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [44, 67, 416, 488], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00168_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [22, 7, 304, 367], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00169_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [121, 46, 693, 800], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00170_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [12, 24, 320, 387], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00171_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [16, 26, 188, 231], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00173_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [37, 14, 186, 214], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00175_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [50, 21, 257, 245], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00177_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [98, 43, 746, 808], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00178_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [72, 113, 435, 593], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00179_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [36, 17, 199, 224], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00180_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [9, 8, 225, 250], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00182_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [28, 125, 323, 348], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00184_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [21, 33, 205, 239], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00187_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [34, 27, 391, 486], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00188_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [42, 40, 188, 216], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00190_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [10, 5, 264, 294], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00191_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [16, 24, 208, 168], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00192_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [1, 33, 236, 239], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00195_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [33, 42, 199, 173], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00196_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [43, 22, 181, 207], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00197_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [16, 7, 221, 300], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00198_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [36, 33, 193, 203], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00199_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [36, 28, 196, 228], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00200_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [100, 66, 413, 464], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00201_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [38, 14, 370, 440], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00202_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [24, 7, 182, 199], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00203_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [5, 4, 220, 164], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00204_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [27, 15, 172, 136], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00206_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [24, 21, 209, 227], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00207_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [0, 32, 232, 329], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00208_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [22, 21, 196, 163], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00209_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [20, 23, 183, 233], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00210_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [35, 17, 197, 220], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00211_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [40, 28, 184, 196], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00212_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [4, 11, 198, 241], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00213_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [40, 24, 149, 168], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00215_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [27, 38, 166, 209], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00217_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [8, 4, 196, 240], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00218_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [42, 35, 186, 206], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00219_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [9, 15, 138, 174], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00220_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [39, 34, 185, 198], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00221_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [62, 14, 384, 431], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00222_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [4, 3, 265, 316], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00223_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [47, 37, 183, 194], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00224_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [2, 1, 198, 249], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00225_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [20, 31, 200, 232], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00226_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [42, 18, 182, 130], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00227_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [26, 27, 419, 484], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00228_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [95, 0, 869, 552], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00230_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [64, 41, 358, 369], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00231_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [40, 29, 193, 204], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00233_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [53, 35, 185, 172], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00234_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [36, 15, 196, 193], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00237_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [6, 4, 202, 237], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00238_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [101, 36, 403, 340], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00239_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [274, 184, 356, 261], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00240_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [164, 193, 226, 258], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00241_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [235, 100, 358, 208], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00242_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [188, 240, 330, 330], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00243_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [298, 177, 372, 232], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00244_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [261, 186, 277, 218], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00245_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [292, 199, 394, 319], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00246_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [230, 109, 268, 165], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00247_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [269, 120, 295, 153], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00248_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [265, 155, 285, 175], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00249_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [260, 87, 394, 226], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00250_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [275, 261, 336, 325], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00251_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [216, 168, 290, 249], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00252_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [212, 249, 295, 329], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00253_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [194, 298, 236, 348], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00254_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [262, 202, 381, 328], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00255_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [212, 141, 277, 214], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00256_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [260, 231, 322, 310], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00257_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [311, 206, 376, 271], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00259_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [313, 299, 387, 356], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00260_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [214, 179, 277, 245], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00261_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [165, 203, 223, 256], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00262_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [255, 174, 343, 259], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00263_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [311, 224, 394, 291], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00264_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [203, 265, 257, 310], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00265_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [236, 213, 314, 296], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00266_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [344, 144, 418, 192], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00267_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [226, 266, 283, 322], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00268_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [269, 252, 352, 336], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00269_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [176, 215, 253, 302], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00270_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [147, 217, 220, 284], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00271_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [266, 269, 314, 316], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00272_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [235, 204, 352, 292], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00275_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [161, 136, 254, 254], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00276_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [231, 127, 318, 205], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00277_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [144, 282, 221, 392], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00278_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [195, 111, 257, 181], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00280_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [156, 171, 180, 194], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00281_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [242, 80, 297, 168], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00283_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [251, 224, 304, 258], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00284_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [125, 298, 190, 343], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00286_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [264, 202, 379, 320], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00288_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [121, 99, 191, 192], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00289_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [216, 245, 267, 287], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00290_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [133, 247, 238, 382], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00291_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [152, 111, 274, 220], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00292_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [196, 111, 252, 188], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00293_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [158, 127, 261, 253], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00294_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [308, 206, 391, 278], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00296_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [135, 161, 253, 345], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00297_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [286, 157, 384, 231], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00298_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [231, 216, 282, 256], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00299_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [220, 253, 288, 311], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00300_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [367, 124, 404, 169], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00303_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [268, 151, 307, 189], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00304_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [244, 92, 294, 183], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00305_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [257, 212, 328, 278], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00306_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [182, 174, 231, 237], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00307_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [304, 165, 375, 237], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00310_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [250, 227, 322, 288], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00312_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [161, 124, 268, 219], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00313_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [186, 191, 273, 270], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00314_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [153, 137, 243, 209], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00315_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [298, 214, 391, 318], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00318_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [272, 188, 320, 232], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00319_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [121, 206, 185, 272], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00320_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [213, 209, 334, 281], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00322_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [191, 120, 249, 183], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00323_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [301, 200, 411, 300], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00324_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [206, 238, 278, 332], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00325_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [181, 108, 240, 195], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00326_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [133, 232, 204, 320], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00328_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [117, 157, 195, 237], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00329_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [186, 137, 276, 209], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00330_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [250, 241, 295, 289], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00331_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [215, 272, 275, 332], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00334_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [272, 146, 389, 289], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00335_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [276, 282, 364, 393], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00337_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [211, 165, 273, 248], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00338_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [227, 284, 340, 383], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00339_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [114, 240, 223, 292], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00340_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [153, 195, 233, 268], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00341_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [304, 261, 345, 326], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00342_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [300, 334, 312, 343], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00343_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [258, 229, 328, 285], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00344_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [274, 136, 370, 221], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00345_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [298, 272, 334, 299], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00348_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [276, 200, 340, 275], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00349_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [183, 210, 220, 276], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00350_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [216, 219, 248, 242], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00351_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [160, 160, 317, 294], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00352_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [215, 246, 295, 335], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00354_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [224, 193, 301, 268], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00355_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [181, 204, 214, 268], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00356_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [302, 224, 337, 273], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00357_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [137, 168, 235, 299], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00360_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [248, 129, 294, 179], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00362_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [124, 239, 218, 331], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00363_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [243, 288, 299, 362], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00364_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [189, 231, 251, 308], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00365_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [160, 92, 280, 220], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00367_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [166, 147, 231, 215], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00368_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [178, 285, 257, 406], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00369_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [252, 208, 310, 269], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00370_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [117, 181, 209, 323], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00371_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [126, 151, 172, 205], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00373_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [213, 252, 269, 319], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00375_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [276, 144, 381, 269], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00378_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [292, 241, 373, 336], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00381_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [181, 245, 240, 310], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00382_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [138, 156, 236, 278], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00385_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [264, 123, 336, 207], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00386_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [164, 144, 252, 278], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00388_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [280, 138, 329, 203], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00390_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [131, 128, 232, 216], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00391_0.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Return bounding boxes of 'abnormal areas' areas as JSON format:\n```json\n[\n{'bbox_2d': [x1, y1, x2, y2], 'label': 'label'},\n...\n]\n```"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"bbox_2d\": [163, 134, 249, 248], \"label\": \"abnormal areas\"}"
+      }
+    ],
+    "images": [
+      "/home/june/datasets/brain_tumor_dataset/images/test_img_00392_0.png"
+    ]
+  }
+]

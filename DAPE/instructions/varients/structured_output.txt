@@ -1,0 +1,6 @@
+Perform a localization task on this brain MRI. Your output must strictly adhere to a machine-readable JSON array of objects, ensuring all coordinates [x1, y1, x2, y2] are normalized and the label accurately reflects the pathology. Return bounding boxes of any abnormal areas as JSON format: If the image do not have the target, return the string: "no target". If detected, return a list of 2D bounding boxes around the target regions in the following JSON format:
+```json
+[
+{"bbox_2d": [x1, y1, x2, y2], "label": "label"}
+]
+```

@@ -1,0 +1,22 @@
+# Core LVLM and Training
+torch
+transformers
+vllm
+accelerate
+
+# Data Processing and Numerical Operations
+numpy
+pandas
+opencv-python-headless
+pillow
+scipy
+
+# API and Web (for OpenRouter/Meta-LLM)
+requests
+openai
+aiohttp
+
+# Utilities
+pathlib
+tqdm
+python-dotenv
